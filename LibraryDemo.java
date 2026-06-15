@@ -19,7 +19,7 @@ public class LibraryDemo {
 
         // 4. Return and try again
         lib.returnBook("101");
-        lib.lendBook("M02", "101"); // Should succeed now
+        lib.lendBook("M02", "101");
 
         System.out.println("--- Final State ---");
     }
